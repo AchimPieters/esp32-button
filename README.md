@@ -15,3 +15,7 @@ Deze branch bevat de enterprise-herbouw opzet.
 cd backend
 uvicorn app.main:app --reload
 ```
+
+## Documentation
+
+The full guide with wiring, background and photos is on StudioPieters: https://www.studiopieters.nl/esp32-button-library/
